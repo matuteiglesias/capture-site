@@ -1,42 +1,23 @@
-# Website
+# Speech Capture Framework
 
-This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
+A Docusaurus site for documenting and operating a compact framework that turns live human cognition into usable artifacts through structured capture, lane-based processing, and selective preservation.
 
-## Installation
+## Scope of v1
 
-```bash
-yarn
-```
+Public surface:
+- Home page
 
-## Local Development
+Docs:
+- Overview
+- Core Principles
+- Capture Modes
+- Quick Routing
+- Templates
 
-```bash
-yarn start
-```
 
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
+## Notes
 
-## Build
+* Blog is intentionally disabled.
+* Docs are the primary product surface.
+* Default scaffold material should remain removed unless intentionally reintroduced.
 
-```bash
-yarn build
-```
-
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
-
-## Deployment
-
-Using SSH:
-
-```bash
-USE_SSH=true yarn deploy
-```
-
-Not using SSH:
-
-```bash
-GIT_USER=<Your GitHub username> yarn deploy
-```
-
-If you are using GitHub pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
-# capture-site
