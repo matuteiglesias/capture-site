@@ -1,31 +1,89 @@
-
 # Content Brief
 
-Goal:
-Expand the site carefully beyond v1 without changing canonical vocabulary.
+## Goal
 
-Rules:
+Expand the Speech Capture Framework site from a basic live v1 into a deeper but still controlled manual.
 
-* Do not invent new modes, lanes, artifact types, or retention states.
-* Prefer short pages over long essays.
-* Every page must answer one operational question.
-* Optimize for reuse by humans and assistants.
-  EOF
+## Current state
 
-cat > prompts/page-template.md <<'EOF'
+The live site already includes the core public homepage and the following docs:
+- Overview
+- Core Principles
+- Capture Modes
+- Quick Routing
+- Templates
 
-# Page Template
+## Expansion objective
 
-Required structure:
+Add missing canonical pages and operational support pages without drifting the framework vocabulary or bloating the site.
 
-1. Title
-2. One-paragraph purpose
-3. Main table or list
-4. 3 to 6 compact examples
-5. Link onward
+## Audience
 
-Constraints:
+### Primary
+- internal human operator
+- AI assistants using the site as a reference surface
 
-* Clear, direct, operational
-* No fluff
-* No long meta-introductions
+### Secondary
+- outside newcomer who needs fast orientation
+
+## Content strategy
+
+- keep the site docs-first
+- preserve a stable vocabulary
+- expand by page queue priority
+- prefer one clear page over multiple overlapping ones
+- only add depth when it reduces real ambiguity or friction
+
+## Non-goals
+
+- building a full app
+- turning the site into a blog
+- documenting every possible edge case
+- inventing a larger ontology
+- producing long theory pages
+
+## Voice
+
+- clear
+- direct
+- operational
+- compact
+- non-promotional
+
+## Canon constraints
+
+Use only:
+- canonical capture modes
+- canonical lanes
+- canonical artifact types
+- canonical retention states
+- canonical principles
+
+If a needed concept does not fit canon, flag it as deferred rather than absorbing it into the framework.
+
+## Quality bar
+
+A page is good enough when:
+- a human can use it quickly
+- an assistant can cite it consistently
+- it reduces confusion rather than adding it
+- it can be maintained without expanding the taxonomy
+
+## Working model for AI-generated content
+
+Each new page should pass through:
+1. page selection from queue
+2. draft generation using page template
+3. canon check against canon-v1
+4. consistency pass against live docs
+5. human skim
+6. merge only if it earns its existence
+
+## Immediate next candidates
+
+- Lane Map
+- Artifact Types
+- Threads vs Artifacts
+- Retention States
+- Promotion Rules
+- New Visitor Guide
