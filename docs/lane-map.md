@@ -1,3 +1,8 @@
+---
+title: Lane Map
+sidebar_position: 6
+---
+
 # Lane Map
 
 A **lane** is a **processing container**. In practice, this usually means a coherent **thread** where a certain kind of capture is processed with enough continuity to stay useful.

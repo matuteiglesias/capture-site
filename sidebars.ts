@@ -7,6 +7,12 @@ const sidebars: SidebarsConfig = {
     'capture-modes',
     'quick-routing',
     'templates',
+    'lane-map',
+    'artifact-types',
+    'threads-vs-artifacts',
+    'retention-states',
+    'assistant-prompt-patterns',
+    'worked-examples'
   ],
 };
 

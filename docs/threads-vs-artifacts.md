@@ -1,3 +1,8 @@
+---
+title: Threads vs Artifacts
+sidebar_position: 8
+---
+
 # Threads vs Artifacts
 
 A **thread** is a **processing container**.  
@@ -44,12 +49,6 @@ Keep material in a **thread** when it is mainly:
 - partial thinking not yet worth preserving
 - context that is useful only while the work is active
 
-Examples:
-- a rough exchange while deciding what a capture is
-- temporary brainstorming that produces no clear residue
-- unfinished wording experiments
-- local troubleshooting notes that are still changing
-
 ## Artifact-worthy material
 
 Promote material into an **artifact** when it becomes:
@@ -58,13 +57,6 @@ Promote material into an **artifact** when it becomes:
 - costly to recreate
 - needed by future-you or another operator
 - useful outside the original thread
-
-Examples:
-- a clear SOP or Runbook
-- a strong Memo or Decision Note
-- a Loop Map that can support future reflection
-- a Next Pointer that reduces restart cost
-- a Closure Memo or Digest worth revisiting later
 
 ## Promotion rule
 
@@ -83,6 +75,6 @@ Create an **artifact** when the result is stable enough to reuse.
 
 ## Related pages
 
-- [Promotion Rules](./promotion-rules)
 - [Retention States](./retention-states)
 - [Quick Routing](./quick-routing)
+- [Artifact Types](./artifact-types)

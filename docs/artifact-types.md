@@ -1,3 +1,8 @@
+---
+title: Artifact Types
+sidebar_position: 7
+---
+
 # Artifact Types
 
 An **artifact** is the canonical output that a capture becomes after processing.
@@ -53,5 +58,5 @@ Use this page to answer one question:
 ## Related pages
 
 - [Templates](./templates)
-- [Promotion Rules](./promotion-rules)
 - [Retention States](./retention-states)
+- [Threads vs Artifacts](./threads-vs-artifacts)
