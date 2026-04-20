@@ -8,11 +8,13 @@ const sidebars: SidebarsConfig = {
     'quick-routing',
     'templates',
     'lane-map',
+    'capture_items',
     'artifact-types',
     'threads-vs-artifacts',
     'retention-states',
+    'curation_review',
     'assistant-prompt-patterns',
-    'worked-examples'
+    'worked-examples',
   ],
 };
 
