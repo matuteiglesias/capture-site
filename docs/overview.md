@@ -11,6 +11,8 @@ This site defines a compact framework for turning live human cognition into usab
 
 Human -> Capture -> Lane / Thread -> Artifact -> Reuse
 
+Captures first become reviewable capture items before they are promoted, merged, archived, or discarded.
+
 ## Canonical routing sentence
 
 This is [capture mode] for [lane]; it should become [artifact].
@@ -23,6 +25,7 @@ Use it to:
 - preserve useful outputs without preserving everything
 - reduce restart friction
 - keep assistants aligned to a stable vocabulary
+- keep captured material usable without flooding the active surface
 
 ## How to use these docs
 

@@ -9,9 +9,9 @@ sidebar_position: 2
 
 Threads are workspaces for thinking and transformation. Durable value should leave the thread as an artifact.
 
-## Capture is cheap. Promotion is selective.
+## Capture is cheap. Promotion is selective. Clutter is removed.
 
-Not everything deserves preservation. Promotion should be deliberate.
+Not everything deserves preservation. Promotion should be deliberate. Review should reduce clutter, not preserve everything.
 
 ## Every capture should have a likely destination artifact.
 

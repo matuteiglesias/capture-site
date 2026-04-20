@@ -1,6 +1,6 @@
 ---
 title: Assistant Prompt Patterns
-sidebar_position: 10
+sidebar_position: 12
 ---
 
 # Assistant Prompt Patterns
@@ -95,6 +95,41 @@ Return:
 - revised draft
 - short list of changes made
 - short list of deferred items that do not fit canon
+
+
+### Capture item creation
+
+Return a capture item using canonical framework vocabulary only.
+
+Return:
+- title
+- body
+- lane
+- mode
+- likely artifact
+- retention
+- short review reason
+
+Constraints:
+- do not invent categories
+- use the lightest sufficient structure
+- if likely artifact is unclear, leave it null and keep the item light
+
+
+### Promotion check
+
+Decide whether this capture item should remain local, merge, promote, archive, or discard.
+
+Return:
+- recommended action
+- target artifact if promoting
+- one-sentence rationale
+
+Constraints:
+- use only canonical vocabulary
+- prefer non-promotion when reuse value is unclear
+
+That would let your agents already emit stable objects now.
 
 
 ## Usage notes

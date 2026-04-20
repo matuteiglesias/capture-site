@@ -1,11 +1,11 @@
 ---
 title: Retention States
-sidebar_position: 8
+sidebar_position: 10
 ---
 
 # Retention States
 
-Retention states define how durable an artifact should be and how much trust or stability it should carry.
+Retention states define how durable an artifact should be and how much trust or stability it should carry. Capture items may carry retention states before promotion into artifacts.
 
 ## State table
 

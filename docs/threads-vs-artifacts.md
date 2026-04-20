@@ -1,6 +1,6 @@
 ---
 title: Threads vs Artifacts
-sidebar_position: 8
+sidebar_position: 9
 ---
 
 # Threads vs Artifacts
@@ -72,6 +72,11 @@ If those conditions are not met, keep it in the thread or leave it ephemeral.
 
 Use a **thread** for active processing.  
 Create an **artifact** when the result is stable enough to reuse.
+
+## Capture items as the bridge
+
+A capture item is a bounded reviewable unit created after capture and before durable promotion.
+It helps the system decide whether material should stay local, merge, promote, archive, or disappear.
 
 ## Related pages
 
