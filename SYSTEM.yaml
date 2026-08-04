@@ -1,0 +1,41 @@
+# This file declares the repository boundary and its place in the GitHub estate.
+schema_version: 1
+id: ops.capture.manual
+repository:
+  id: repo.capture-site
+  github: matuteiglesias/capture-site
+domain: operations
+system: ops.capture
+role: manual-capture-surface
+lifecycle: active
+authority:
+  status: proposed
+  owns:
+  - manual capture interface and submitted capture records
+  - capture-oriented publication surface
+  does_not_own:
+  - office command execution
+  - canonical project state
+  - downstream automation policy
+interfaces:
+  consumes: []
+  produces:
+  - artifact:ops.capture-record@1
+upstream: []
+downstream:
+- repo.office-auto-lab
+canonical_commands:
+- npm run dev
+- npm run build
+generated_paths:
+- .next/
+- out/
+verification:
+  status: metadata-only
+  last_verified: '2026-08-04'
+  command: null
+  unknowns:
+  - persistence backend and production deployment require confirmation
+maintenance:
+  cadence: quarterly
+  next_review: '2026-11-01'
